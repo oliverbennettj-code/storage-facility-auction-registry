@@ -1,0 +1,1 @@
+# storage-facility-auction-registry
